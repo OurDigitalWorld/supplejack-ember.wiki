@@ -8,9 +8,9 @@ Thus far the Supplejack community in North America is a very tiny one, hopefully
 [Our Digital World](https://ourdigitalworld.net/)
  
 
--Page 1 - Ember
--Page 2 - Docker SJ on Linux
--Page 3 - Docker SJ in cloud
--links to parsers and clients 
+1 Page 1 - Ember
+Page 2 - Docker SJ on Linux
+Page 3 - Docker SJ in cloud
+links to parsers and clients 
 -bits and tricks
 
