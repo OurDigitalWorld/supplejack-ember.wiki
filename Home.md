@@ -6,7 +6,7 @@ This additional documentation is meant as a supplement to the existing, and alre
 If you have additions or corrections to add, login with your github account and edit away!
 Thus far the Supplejack community in North America is a very tiny one, hopefully this wiki can help to change that. We have been using Slack as our primary means of communication. If you are interested in joining our channel (https://supplejack-na.slack.com/) contact one of us: daniel.sifton@viu.ca
  
-- Ember client [fastboot multiclients and on server
+- [Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
 - Docker SJ on Linux [from GD]
 - Docker SJ in cloud [WIP from GD]
 links to parsers and clients 
