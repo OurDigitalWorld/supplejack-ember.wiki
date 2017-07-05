@@ -10,9 +10,9 @@ These droplets have the following specs:
 
 ### Build it! ###
 
-[Build and secure](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04) an SJ1 server for yourself. Build only one server at this time. You can select the LEMP one-click app here to reduce your workload. t
+[Build and secure](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04) an SJ1 server for yourself. Build only one server at this time. You can select the LEMP one-click app here to reduce your workload.
 
-Follow until **Step 4** in [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux).(We cloned the Supplejack-Docker repository into the home folder of a shared admin user account) this time, after you move to the directory . . . 
+Follow until **Step 4** in [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux). (We cloned the Supplejack-Docker repository into the home folder of a shared admin user account) this time, after you move to the directory . . . 
 
 `$ cd supplejack_docker`
 
@@ -27,7 +27,11 @@ This will spin up a new droplet [SJ2] for you! Once that's done, secure it like 
 
 
 
-How much does this cost?
-UFW ports
-NGINX congif (digital ocean - copy)
+
+
+- How much does this cost?
+- UFW ports
+- NGINX congif (digital ocean - copy)
+- access SJ2 - docker - to manually re-index
+
 
