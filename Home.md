@@ -8,7 +8,8 @@ Thus far the Supplejack community in North America is a very tiny one, hopefully
  
 - [Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
 - [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux)
-- Docker SJ in cloud Ember too, [WIP from GD]  
-links to parsers and all clients 
--bits and tricks: slack/schema
+- [Supplejack-Docker in the cloud](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-the-cloud)
+- [Ember Client in the cloud]
+- [tricks / bits / links to things]
+
 
