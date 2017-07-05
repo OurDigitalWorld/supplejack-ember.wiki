@@ -30,8 +30,9 @@ This will spin up a new droplet [SJ2] for you! Once that's done, secure it like 
 
 
 - How much does this cost?
-- UFW ports
+- UFW ports allow 
 - NGINX congif (digital ocean - copy)
-- access SJ2 - docker - to manually re-index
+- access SJ2 - docker - 
+
 
 
