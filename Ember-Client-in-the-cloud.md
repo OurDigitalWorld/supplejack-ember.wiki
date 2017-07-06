@@ -64,8 +64,6 @@ When you want to look at your session again, login to your webserver and run one
 
 - `screen -ls` list screens
 
-- 'screen -r #'
-
 - `screen -X -S [session # you want to kill] quit`
 
 - `pkill screen` 
