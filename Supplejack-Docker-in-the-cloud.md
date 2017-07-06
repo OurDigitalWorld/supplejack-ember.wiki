@@ -33,6 +33,7 @@ This will spin up a new droplet [SJ2] for you! Once that's done, secure it like 
 - UFW ports allow 
 - NGINX congif (digital ocean - copy)
 - access SJ2 - docker - 
+- port in ip 
 
 
 
