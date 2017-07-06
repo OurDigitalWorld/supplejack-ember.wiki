@@ -29,9 +29,9 @@ $ docker-machine start supplejack-docker
 $ eval $(docker-machine env supplejack-docker)
 ```
 
-`ssh` into your new server [SJ2]
+`ssh` into your new server [SJ2] with
 
-`docker-machine ssh supplejack-docker` [you run the docker commands from SJ1, and ssh into SJ2 to access the containers]
+`docker-machine ssh supplejack-docker`  [you run the docker commands from SJ1, and ssh into SJ2 to access the containers]
 
 secure it like you did for SJ1, and install the remaining [LEMP](https://www.digitalocean.com/community/tutorials/how-to-install-linux-nginx-mysql-php-lemp-stack-in-ubuntu-16-04) pieces. 
 
@@ -48,7 +48,7 @@ After this final command finishes (which may take several minutes), Supplejack D
 ```
 $ docker-compose up
 ```
-This will take a bit, when it's complete, open a new terminal, and from the app root on SJ1 run:
+This will take a bit, when it's complete open a new terminal, and from the app root on SJ1 run:
 
 ```
 $ eval $(docker-machine env supplejack-docker)
