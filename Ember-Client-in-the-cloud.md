@@ -5,10 +5,10 @@ To act as a discovery layer for our Supplejack-Docker in the cloud instance we b
 This too, is a DigitalOcean droplet with the following specs:
 - SJ3 8GB/80GB Ubuntu LEMP
 
-Once you have built your Ember client locally[Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client) load the folder onto you web server. 
+Once you have built your Ember client locally, (see the [Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client) page) load the folder onto you web server. 
 If you don't intend to run it with `fastboot` you just run 
 
-`ember build' 
+`ember build`
 
 and then use `scp`, `rsync` or even `ftp` to put your `dist` folder on your server. 
 
