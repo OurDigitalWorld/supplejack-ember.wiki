@@ -5,7 +5,7 @@ To act as a discovery layer for our Supplejack-Docker in the cloud instance we b
 This too, is a DigitalOcean droplet with the following specs:
 - SJ3 8GB/80GB Ubuntu LEMP
 
-**If your running the application without `fastboot`**
+**If you're running the application without `fastboot`**
 
 On a local version of your client (see the [Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client) page), make sure you change the following variables in `environment.js`
 
