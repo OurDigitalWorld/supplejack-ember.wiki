@@ -36,7 +36,7 @@ Assuming you're using nginx on your server, modify your nginx config file:
         }
 ```
 
-**If you're running the application with `fastboot` . . . **
+**If you're running the application with `fastboot`** . . . 
 
 you again build it locally, but this time when your done: 
 
