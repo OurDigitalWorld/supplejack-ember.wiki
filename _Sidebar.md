@@ -1,4 +1,4 @@
-- Home
+- [Intro](https://github.com/OurDigitalWorld/supplejack-ember/wiki)
 - [Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
 - [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux)
 - [Supplejack-Docker in the cloud](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-the-cloud)
