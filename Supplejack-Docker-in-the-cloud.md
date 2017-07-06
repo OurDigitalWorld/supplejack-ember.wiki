@@ -16,7 +16,7 @@ Follow until **Step 4** in [Supplejack-Docker in Linux](https://github.com/OurDi
 
 `$ cd supplejack_docker`
 
-generate a DigitalOcean access token and create the new server by using the DigitalOcean driver instead of the VirtualBox one [you could use the AWS driver one too if that's how you roll]. Here's a list of [drivers](https://docs.docker.com/machine/drivers/)
+generate a [DigitalOcean access token](https://www.digitalocean.com/community/tutorials/how-to-use-the-digitalocean-api-v2) and create the new server by using the DigitalOcean driver instead of the VirtualBox one [you could use the AWS driver one too if that's how you roll]. Here's a list of [drivers](https://docs.docker.com/machine/drivers/)
 
 
 ```
