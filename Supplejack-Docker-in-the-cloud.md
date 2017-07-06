@@ -38,7 +38,7 @@ secure it like you did for SJ1, and install the remaining [LEMP](https://www.dig
 
 ### Install it! ###
 
-Exit SJ2 and continue with the install from SJ1. (Making sure you've made a copy of the file `application.yml.docker`, and rename it `application.yml` you can also add the rack-cors configuration [**Step 4 of the Ember Client installation**](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
+Exit SJ2 and continue with the install from SJ1. (Making sure you've made a copy of the file `application.yml.docker`, and rename it `application.yml` you can also add the rack-cors configuration [Step 4 of the Ember Client installation](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
 
 ```
 $ docker-compose build
@@ -59,10 +59,10 @@ You should see:
 NAME                ACTIVE   DRIVER         STATE     URL                         SWARM   DOCKER    ERRORS
 supplejack-docker   *        digitalocean   Running   tcp://138.197.71.234:2376           v1.13.1   
 ```
-
+then run:
 `$ docker ps`
 
-If Supplejack Docker was installed correctly, you should see something like: [except, of course these containers have been running for a while) 
+If Supplejack Docker was installed correctly, you should see something like this: [except, of course these containers have been running for a while) 
 
 ```
 CONTAINER ID        IMAGE                        COMMAND                  CREATED             STATUS              PORTS                    NAMES
@@ -108,7 +108,10 @@ Nginx HTTP (v6)            ALLOW       Anywhere (v6)
 
 
 Once Supplejack Docker has been successfully installed, it needs to be seeded with default users before you can start working with it. Again, from the app root on SJ1 enter the following commands:
+
 ```
+$ eval $(docker-machine env supplejack-docker)
+$ docker-machine ls
 $ docker exec -it manager rake docker:seed
 $ docker exec -it worker rake docker:seed
 $ docker exec -it api rake docker:seed
@@ -142,25 +145,7 @@ solr: http://SJ1-IP-ADDRESS:8983/solr
 
 ```
 
-
-
-
-
-
------
-
-
-
-
-```
-
-------
-
-- How much does this cost?
-- UFW ports allow 
-- NGINX congif (digital ocean - copy)
-- access SJ2 - docker - 
-- port in ip 
+That's it. Now go outside for a while.
 
 
 
