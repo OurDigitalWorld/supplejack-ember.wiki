@@ -2,7 +2,7 @@ For our demonstration, and to further our own understanding of Supplejack, we bu
 
 ### Architecture ###
 
-We utilized a two "droplet" (server) system for our project. One droplet acts as file host [SJ1], allowing multi-users access to the files like `record_schema.rb`, that would be regularly edited by multiple developers, the second droplet [SJ2] acts as docker host (playing the role that Virtualbox does in the local deployment of Supplejack-Docker)
+We utilized a two "droplet" (server) system for our project. One droplet acts as file host [SJ1], allowing multi-users access to the files like `record_schema.rb`, that would be regularly edited by multiple developers. The second droplet [SJ2] acts as the docker host (playing the role that Virtualbox does in the local deployment of Supplejack-Docker)
 
 These droplets have the following specs:
 - SJ1 8GB/80GB Ubuntu LEMP
@@ -12,7 +12,7 @@ These droplets have the following specs:
 
 [Build and secure](https://www.digitalocean.com/community/tutorials/initial-server-setup-with-ubuntu-16-04) an SJ1 server for yourself. Build only one server at this time. You can select the LEMP one-click app here to reduce your workload.
 
-Follow until **Step 4** in [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux). (We cloned the Supplejack-Docker repository into the home folder of a shared admin user account) this time, after you move to the directory . . . 
+Follow until **Step 4** in [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux). (We cloned the Supplejack-Docker repository into the home folder of a shared admin user account). This time after you move to the directory . . . 
 
 `$ cd supplejack_docker`
 
