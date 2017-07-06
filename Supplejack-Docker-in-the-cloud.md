@@ -77,6 +77,9 @@ b15001d545d4        supplejackdocker_solr        "java -jar start.jar"    4 mont
 ad5d880180e3        mongo:2.6.12                 "/entrypoint.sh mo..."   4 months ago        Up 2 weeks          27017/tcp                supplejackdocker_mongodb_1
 ```
 
+
+### Configure it! ###
+
 Make sure your servers and ports can communicate with one another, by adjusting the [ufw](https://www.digitalocean.com/community/tutorials/ufw-essentials-common-firewall-rules-and-commands) as needed. For our SJ1 we have: 
 
 ```
