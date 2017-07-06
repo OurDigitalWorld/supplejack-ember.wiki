@@ -51,13 +51,24 @@ On you server from the web directory, you can now run:
 to run the Ember client with `fastboot` (it's way faster . . .!)
 
 If you exit the terminal, your application will exit as well. So, you need to run it detached. You could run it as a service. We run it with [screen](https://www.gnu.org/software/screen/manual/screen.html)
-
-- `$ screen`
-- `$ PORT=8000 node fastboot-server.js`
-- `CTRL-A then hit D`
-
+```
+$ screen
+$ PORT=8000 node fastboot-server.js
+CTRL-A then hit D
+```
 Your session is now running in the background [and you can exit your terminal] 
 
+When you want to look at your session again, login to your webserver and run one of the following commands: 
+
+- `screen -r` 
+
+- `screen -ls` list screens
+
+- 'screen -r #'
+
+- `screen -X -S [session # you want to kill] quit`
+
+- `pkill screen` 
 
 
 
