@@ -1,7 +1,7 @@
 
 Our intent here is to document usage of the supplejack-ember repository, and provide docs around our experiences setting up and running Supplejack both locally and in the cloud for [Our Digital World](https://ourdigitalworld.net/) and the [British Columbia Digital Library](https://bclaconnect.ca/provincial-digital-library-pdl/)
 
-This additional documentation is meant as a supplement to the existing, and already awesome [Supplejack](http://digitalnz.github.io/supplejack/start/supplejack-website.html) documentation written by the good folks at DigitalNZ. 
+This additional documentation is not meant as a replacement, but as a supplement to the existing, and already awesome [Supplejack](http://digitalnz.github.io/supplejack/start/supplejack-website.html) documentation written by the good folks at DigitalNZ. 
 
 If you have additions or corrections to add, login with your github account and edit away!
 Thus far the Supplejack community in North America is a very tiny one, hopefully this wiki can help to change that. We have been using Slack as our primary means of communication. If you are interested in joining our channel (https://supplejack-na.slack.com/) contact one of us: daniel.sifton@viu.ca
