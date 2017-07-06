@@ -44,13 +44,15 @@ you again build it locally, but this time when your done:
 - remove every dependency from `package.json` except `fastboot-app-server` and `fastboot-watch-notifier`
 - run `npm prune`
 - load all the remaining folders/files to your web server
-- going forward all updates to the app on the server will now just be a push to the `dist` folderigate
+- going forward all updates to the app on the server will now just be a push to the `dist` 
 
 On you server from the web directory, you can now run:
+
 `PORT=8000 node fastboot-server.js` 
+
 to run the Ember client with `fastboot` (it's way faster . . .!)
 
-If you exit the terminal, your application will exit as well. So, you need to run it detached. You could run it as a service. We run it with [screen](https://www.gnu.org/software/screen/manual/screen.html)
+But if you exit the terminal, your application will exit as well. So, you need to run it detached. You could run it as a service. We run it with [screen](https://www.gnu.org/software/screen/manual/screen.html)
 ```
 $ screen
 $ PORT=8000 node fastboot-server.js
