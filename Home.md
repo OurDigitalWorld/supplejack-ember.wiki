@@ -11,7 +11,7 @@ We have been using Slack as our primary means of communication. If you are inter
 - [Ember Client](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
 - [Supplejack-Docker in Linux](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-Linux)
 - [Supplejack-Docker in the cloud](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Supplejack-Docker-in-the-cloud)
-- [Ember Client in the cloud]
+- [Ember Client in the cloud](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-Client-in-the-cloud)
 - [tricks / bits / links to things the HOWTO + API keys for region specific users... jurisdiction field
 ]
 
