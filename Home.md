@@ -1,5 +1,5 @@
 
-Our intent here is to document usage of the supplejack-ember repository, and provide docs around our experiences setting up and running Supplejack both locally and in the cloud for [Our Digital World](https://ourdigitalworld.net/)[British Columbia Digital Library](https://bclaconnect.ca/provincial-digital-library-pdl/), and the Texas Digital Library
+Our intent here is to document usage of the supplejack-ember repository, and provide docs around our experiences setting up and running Supplejack both locally and in the cloud for [Our Digital World](https://ourdigitalworld.net/), the [British Columbia Digital Library](https://bclaconnect.ca/provincial-digital-library-pdl/), and the Texas Digital Library
 
 This additional documentation is not meant as a replacement, but as a supplement to the existing, and already awesome [Supplejack](http://digitalnz.github.io/supplejack/start/supplejack-website.html) documentation written by the good folks at DigitalNZ. 
 
