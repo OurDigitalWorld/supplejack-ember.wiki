@@ -38,7 +38,7 @@ secure it like you did for SJ1, and install the remaining [LEMP](https://www.dig
 
 ### Install it! ###
 
-Exit SJ2 and continue with the install from SJ1. (Making sure you've made a copy of the file `application.yml.docker`, and rename it `application.yml` you can also add the rack-cors configuration [Step 4 of the Ember Client installation](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
+Exit SJ2 and continue with the install from SJ1. (Making sure you've made a copy of the file `application.yml.docker`, and renamed it `application.yml` you can also add the rack-cors configuration [Step 4 of the Ember Client installation](https://github.com/OurDigitalWorld/supplejack-ember/wiki/Ember-client)
 
 ```
 $ docker-compose build
