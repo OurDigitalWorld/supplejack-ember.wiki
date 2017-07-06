@@ -36,6 +36,8 @@ Assuming you're using nginx on your server, modify your nginx config file:
         }
 ```
 
+and view the client at your server's ip address
+
 **If you're running the application with `fastboot`** . . . 
 
 you again build it locally, but this time when your done: 
@@ -70,13 +72,28 @@ When you want to look at your session again, login to your webserver and run one
 
 - `pkill screen` 
 
+As an experiment, we skinned slightly different versions of the client, and run three of them from the same webserver.
+
+- change the ports in `package.json` [i.e. 8001, 8002]
+- load your clients (in subfolders at `/var/www/html`)
+
+run your clients detached via screen
+
+`$ screen`
+`$ PORT=800* node fastboot-server.js`
+`CTRL-A then hit D`
+
+
+-------WIP--------
+optional Triclops
 
 
 
+ 
 
 
 
-   - scp
+   - why would we do this? 
    - fastboot PORT=8000 node fastboot-server.js
    - package.json
    - multiple client s- triclops
