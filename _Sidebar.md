@@ -1,2 +1,6 @@
-Home
-Ember Client
+- Home
+- Ember Client
+- Supplejack-Docker in Linux
+- Supplejack-Docker in the cloud
+- Ember Client in the cloud
+- bits / tips / tricks 
