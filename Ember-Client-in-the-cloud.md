@@ -52,9 +52,7 @@ On you server from the web directory, you can now run:
 
 `PORT=8000 node fastboot-server.js` 
 
-to run the Ember client with `fastboot` (it's way faster . . .!)
-
-But if you exit the terminal, your application will exit as well. So, you need to run it detached. You could run it as a service. We run it with [screen](https://www.gnu.org/software/screen/manual/screen.html)
+But if you exit the terminal, your application will exit as well. So, you need to run it detached. You could run it as a service, but we run it with [screen](https://www.gnu.org/software/screen/manual/screen.html)
 ```
 $ screen
 $ PORT=8000 node fastboot-server.js
