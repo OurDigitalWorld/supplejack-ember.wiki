@@ -78,7 +78,7 @@ As an experiment, we skinned slightly different versions of the client, and run 
 run your clients detached via screen
 ```
 $ screen
-$ PORT=800* node fastboot-server.js
+$ PORT=800[*] node fastboot-server.js
 CTRL-A then hit D
 ```
 
