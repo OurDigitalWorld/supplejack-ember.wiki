@@ -83,17 +83,5 @@ CTRL-A then hit D
 ```
 
 
--------WIP--------
-optional Triclops
 
-
-
- 
-
-
-
-   - why would we do this? 
-   - fastboot PORT=8000 node fastboot-server.js
-   - package.json
-   - multiple client s- triclops
 
