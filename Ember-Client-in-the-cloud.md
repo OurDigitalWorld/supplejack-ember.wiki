@@ -5,7 +5,7 @@ To act as a discovery layer for our Supplejack-Docker in the cloud instance we b
 This too, is a DigitalOcean droplet with the following specs:
 - SJ3 8GB/80GB Ubuntu LEMP*
 
-[we have since moved this application to a 8GB/80GB RHEL7 LEMP server, make sure your `iptables` are configured for the ports below]
+<sub>[we have since moved this application to a 8GB/80GB RHEL7 LEMP server, make sure your `iptables` are configured for the ports below]<sub>
 
 **If you're running the application without `fastboot`**
 
