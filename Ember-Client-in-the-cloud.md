@@ -48,6 +48,7 @@ you again build it locally, but this time when your done:
 - remove every dependency from `package.json` except `fastboot-app-server` and `fastboot-watch-notifier`
 - run `npm prune`
 - load all the remaining folders/files to your web server
+- install [node.js, bower, and ember cli](https://nodejs.org/en/download/package-manager/)on your server
 - going forward all updates to the app on the server will now just be a push to the `dist` 
 
 On you server from the web directory, you can now run:
